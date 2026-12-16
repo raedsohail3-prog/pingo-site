@@ -1,2 +1,3 @@
-# pingo-site
-Pingo – networks &amp; security services in Bahrain (Arabic / English / Urdu landing page)
+# WaveFix
+
+Networks & security services in Bahrain — one page in Arabic, English and Urdu.
