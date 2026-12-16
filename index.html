@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pingo | شبكات وحماية في البحرين</title>
+<meta name="claude:search" content="Bilingual Arabic landing page for a home and small-shop networking service in Bahrain: router setup, Wi-Fi boosting, guest Wi-Fi and security checks, booked on WhatsApp. Dark navy hero with an animated router diagram, service cards, university projects and a hire-me section. Has an English version.">
+<meta id="m-desc" name="description" content="Pingo مع رائد سهيل: ضبط الراوتر، تقوية الواي فاي، شبكة ضيوف للمحلات وفحص أمان الشبكة والحسابات في البحرين. احجز على الواتساب.">
+<meta property="og:title" content="Pingo | شبكات وحماية في البحرين">
+<meta property="og:description" content="شبكة أسرع وأكثر أماناً لبيتك أو محلك. راسلني على الواتساب وآخذ السعر قبل البدء.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.jpg"><!-- Add the share image here -->
+<meta name="theme-color" content="#0B1D2E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel: turn this on and put your pixel ID in place of YOUR_PIXEL_ID
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','YOUR_PIXEL_ID');fbq('track','PageView');
+</script>
+-->
+
+<style>
+:root{
+  --ink:#0B1D2E; --ink-2:#12304A; --ink-3:#1B4263;
+  --paper:#F5F2EA; --card:#FFFFFF; --line:#E2DCCE;
+  --text:#14212E; --muted:#5A6774;
+  --green:#19C37D; --green-ink:#052A1A;
+  --amber:#FFB020; --sky:#7CC4FF;
+  --radius:20px; --maxw:1100px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Tajawal",system-ui,sans-serif;background:var(--paper);color:var(--text);
+  font-size:17px;line-height:1.85;overflow-x:hidden;padding-bottom:86px}
+[lang=en] body,body:lang(en){line-height:1.7}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;direction:ltr;unicode-bidi:isolate}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
+section{padding-block:68px}
+h1,h2,h3{font-weight:800;line-height:1.3}
+h2{font-size:clamp(27px,5.6vw,40px);margin-bottom:12px}
+.kicker{display:inline-block;font-size:13px;letter-spacing:.04em;color:var(--ink-3);
+  background:#E4EEF6;padding:5px 12px;border-radius:8px;margin-bottom:14px}
+.lead{color:var(--muted);max-width:620px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;
+  border-radius:14px;font-family:inherit;font-weight:800;font-size:18px;text-decoration:none;border:0;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s}
+.btn-wa{background:var(--green);color:var(--green-ink);box-shadow:0 10px 26px -10px rgba(25,195,125,.8)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(25,195,125,.95)}
+.btn-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.btn-line:hover{border-color:var(--amber);color:var(--amber)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-3)}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:40;background:rgba(11,29,46,.92);backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;font-weight:800;font-size:17px}
+.logo .name{font-size:22px;color:#fff}
+.logo .name b{color:var(--green)}
+.logo small{color:#9FB4C6;font-weight:400;font-size:14px}
+.nav nav{display:none;gap:22px;font-size:15px}
+.nav nav a{text-decoration:none;color:#C9D7E3}
+.nav nav a:hover{color:#fff}
+.nav-end{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border-radius:12px;font-size:15px;font-weight:700;
+  text-decoration:none;color:#fff;border:1.5px solid rgba(255,255,255,.28)}
+.lang:hover{border-color:var(--green);color:var(--green)}
+.nav .btn{min-height:42px;font-size:15px;padding:0 16px}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding-block:44px 76px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(124,196,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(124,196,255,.07) 1px,transparent 1px);
+  background-size:36px 36px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 78%)}
+.hero .wrap{position:relative;display:grid;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,8vw,60px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero .sub{color:#B9C9D8;font-size:18px;max-width:540px;margin-bottom:26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:14px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#D5E1EC}
+
+/* topology */
+.topo{width:min(440px,92vw);margin-inline:auto}
+.topo svg{width:100%;height:auto;display:block}
+.link{stroke:var(--sky);stroke-width:1.6;stroke-dasharray:5 7;opacity:.7;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.wave{fill:none;stroke:var(--green);stroke-width:2.2;stroke-linecap:round;opacity:0;animation:wave 2.4s ease-out infinite}
+.wave.w2{animation-delay:.5s}.wave.w3{animation-delay:1s}
+@keyframes wave{0%{opacity:0}30%{opacity:1}100%{opacity:0}}
+.node rect,.node circle{fill:var(--ink-2);stroke:rgba(124,196,255,.55);stroke-width:1.4}
+.node text{fill:#DCE8F3;font-family:"IBM Plex Mono",monospace;font-size:10px;text-anchor:middle}
+.node .ok{fill:var(--green);stroke:none}
+.router rect{fill:var(--ink-3);stroke:var(--green);stroke-width:2}
+
+/* pains */
+.pains{background:#fff;border-bottom:1px solid var(--line);padding-block:26px}
+.pains .wrap{display:grid;gap:10px}
+.pain{display:flex;gap:12px;align-items:center;font-weight:700}
+.pain > span[aria-hidden]{flex:none;width:36px;height:36px;border-radius:10px;background:#FFF3DC;display:grid;place-items:center;font-size:18px}
+
+/* services */
+.grid{display:grid;gap:16px;margin-top:30px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative;
+  transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(11,29,46,.45)}
+.svc .num{position:absolute;top:18px;font-size:13px;color:#A9B3BD}
+[dir=rtl] .svc .num{left:20px}
+[dir=ltr] .svc .num{right:20px}
+.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--ink);color:var(--green);display:grid;place-items:center;margin-bottom:14px}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:16px}
+.svc ul{list-style:none;margin-top:12px;display:grid;gap:6px;font-size:15px}
+.svc li{display:flex;gap:8px}
+.svc li::before{content:"✓";color:var(--green);font-weight:800}
+.price-note{margin-top:22px;padding:18px 20px;border-radius:16px;background:#FFF7E6;border:1px solid #F3DDA8;display:flex;gap:12px;align-items:flex-start}
+
+/* steps */
+.steps{background:#fff;border-block:1px solid var(--line)}
+.step-list{display:grid;gap:14px;margin-top:28px;counter-reset:s}
+.step{counter-increment:s;display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:var(--radius);background:var(--paper)}
+.step::before{content:counter(s);flex:none;width:46px;height:46px;border-radius:50%;background:var(--green);color:var(--green-ink);
+  display:grid;place-items:center;font-weight:800;font-size:20px}
+.step h3{font-size:18px;margin-bottom:2px}
+.step p{color:var(--muted);font-size:16px}
+
+/* work */
+.work{display:grid;gap:16px;margin-top:30px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
+.proj .tag{align-self:flex-start;font-size:12.5px;padding:3px 10px;border-radius:6px;background:#E4EEF6;color:var(--ink-3);font-weight:700}
+.proj h3{font-size:19px}
+.proj p{color:var(--muted);font-size:15.5px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tools span{font-size:12px;padding:3px 9px;border-radius:6px;background:var(--ink);color:#CFE0EE}
+.proj.next{background:transparent;border:2px dashed #C9C1AE;align-items:flex-start;justify-content:center}
+.proj.next h3{color:var(--ink-3)}
+.proj.next a{font-weight:800;color:#0C8F5A}
+
+/* creds */
+.creds{background:#fff;border-block:1px solid var(--line)}
+.cred-grid{display:grid;gap:16px;margin-top:28px}
+.cred{padding:24px;border-radius:var(--radius);border:1px solid var(--line);background:var(--paper)}
+.cred h3{font-size:19px;margin-bottom:4px}
+.cred p{color:var(--muted);font-size:16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills span{font-size:13px;padding:5px 11px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+
+/* hire */
+.hire{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hire::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:60px solid rgba(25,195,125,.08);
+  inset-inline-start:-140px;bottom:-160px}
+.hire .wrap{position:relative;display:grid;gap:28px}
+.hire .kicker{background:rgba(255,255,255,.08);color:var(--amber)}
+.hire .lead{color:#B9C9D8}
+.facts{display:grid;gap:12px}
+.fact{padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.fact b{display:block;color:var(--green);font-size:15px;margin-bottom:2px}
+.fact span{color:#D5E1EC;font-size:15.5px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-block:18px 24px}
+.skills span{font-size:13px;padding:5px 11px;border-radius:8px;border:1px solid rgba(124,196,255,.35);color:#CFE4F7}
+
+/* faq */
+.faq-list{display:grid;gap:10px;margin-top:26px;max-width:780px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px}
+details[open]{border-color:var(--green)}
+summary{cursor:pointer;list-style:none;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:#0C8F5A;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:18px}
+
+/* final */
+.final{text-align:center}
+.final-box{background:var(--green);color:var(--green-ink);border-radius:28px;padding:46px 22px}
+.final-box h2{max-width:620px;margin-inline:auto}
+.final-box p{max-width:520px;margin:0 auto 22px;opacity:.85}
+
+footer{padding:26px 0 30px;color:var(--muted);font-size:14px;text-align:center}
+
+.sticky{position:fixed;inset-inline:12px;bottom:12px;z-index:50}
+.sticky .btn{width:100%;min-height:58px;box-shadow:0 12px 30px -8px rgba(11,29,46,.6)}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:759px){ .nav .btn{display:none} }
+@media (max-width:420px){ .logo small{display:none} }
+.lang,.nav .btn{white-space:nowrap}
+@media (min-width:760px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .nav nav{display:flex}
+  section{padding-block:92px}
+  .hero{padding-block:70px 100px}
+  .hero .wrap{grid-template-columns:1.1fr .9fr}
+  .pains .wrap{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .step-list{grid-template-columns:repeat(3,1fr)}
+  .step{flex-direction:column}
+  .work{grid-template-columns:repeat(2,1fr)}
+  .cred-grid{grid-template-columns:repeat(2,1fr)}
+  .hire .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
+}
+@media (min-width:1000px){ .work{grid-template-columns:repeat(3,1fr)} }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .wave{opacity:.8}.reveal{opacity:1;transform:none}
+}
+
+.langs{display:inline-flex;border:1.5px solid rgba(255,255,255,.28);border-radius:12px;overflow:hidden;flex:none}
+.langs button{min-height:40px;min-width:44px;padding:0 10px;background:transparent;color:#C9D7E3;border:0;
+  font:700 14px/1 "Tajawal",system-ui,sans-serif;cursor:pointer}
+.langs button+button{border-inline-start:1px solid rgba(255,255,255,.18)}
+.langs button:hover{color:#fff}
+.langs button[aria-pressed=true]{background:var(--green);color:var(--green-ink)}
+html[lang=en] body{line-height:1.7}
+html[lang=ur] body{font-family:"Noto Nastaliq Urdu","Tajawal",serif;line-height:2.25}
+html[lang=ur] h1,html[lang=ur] h2,html[lang=ur] h3{line-height:1.9;font-weight:700}
+html[lang=ur] .hero h1{font-size:clamp(28px,6.4vw,48px)}
+html[lang=ur] .btn{font-weight:700;line-height:1.6}
+
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Pingo">
+      <span class="name mono">Pingo<b>.</b></span><small data-t="tagline">شبكات وحماية</small>
+    </a>
+    <nav aria-label="أقسام الصفحة" data-a="aria-label:navlabel">
+      <a href="#services" data-t="nav1">الخدمات</a>
+      <a href="#work" data-t="nav2">شغلي</a>
+      <a href="#creds" data-t="nav3">الشهادات</a>
+      <a href="#hire" data-t="nav4">للشركات</a>
+    </nav>
+    <div class="nav-end">
+      <div class="langs" role="group" aria-label="Language / اللغة / زبان"><button type="button" data-l="ar" lang="ar">عربي</button><button type="button" data-l="en" lang="en">EN</button><button type="button" data-l="ur" lang="ur">اردو</button></div>
+      <a href="https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B4%D8%A8%D9%83%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-wa js-cta" data-event="Lead" data-a="href:WA_BOOK" data-t="nav_cta">احجز خدمة</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1 data-t="h1">شبكة <em>أسرع</em> وأكثر <em>أماناً</em> لبيتك أو محلك</h1>
+      <p class="sub" data-t="sub">أنا رائد سهيل، طالب شبكات وأمن سيبراني في البحرين. أضبط الراوتر، أقوّي الواي فاي، وأحمي شبكتك وحساباتك.</p>
+      <div class="actions">
+        <a href="https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B4%D8%A8%D9%83%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-wa js-cta" data-event="Lead" data-a="href:WA_BOOK">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.6-.6-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1z"/></svg>
+          <span data-t="cta_wa">احجز خدمة على الواتساب</span>
+        </a>
+        <a href="#hire" class="btn btn-line" data-t="cta_hire">للشركات: تعرّف عليّ</a>
+      </div>
+      <div class="chips">
+        <span class="chip" data-t="chip1">تعرف السعر قبل البدء</span>
+        <span class="chip" data-t="chip2">أشرح لك كل شي سويته</span>
+        <span class="chip" data-t="chip3">عربي • English • اردو</span>
+      </div>
+    </div>
+
+    <div class="topo" role="img" aria-label="رسم توضيحي: راوتر في الوسط متصل بجوال ولابتوب وكاميرا وجهاز كاشير" data-a="aria-label:topo">
+      <svg viewBox="0 0 400 340">
+        <line class="link" x1="200" y1="170" x2="70"  y2="70"/>
+        <line class="link" x1="200" y1="170" x2="330" y2="70"/>
+        <line class="link" x1="200" y1="170" x2="70"  y2="280"/>
+        <line class="link" x1="200" y1="170" x2="330" y2="280"/>
+        <path class="wave w1" d="M176 138 Q200 118 224 138"/>
+        <path class="wave w2" d="M164 126 Q200 96 236 126"/>
+        <path class="wave w3" d="M152 114 Q200 74 248 114"/>
+        <g class="node router">
+          <rect x="150" y="150" width="100" height="44" rx="12"/>
+          <circle class="ok" cx="168" cy="172" r="4"/><circle class="ok" cx="182" cy="172" r="4"/>
+          <text x="218" y="176">ROUTER</text>
+        </g>
+        <g class="node"><rect x="26" y="44" width="88" height="46" rx="12"/><circle class="ok" cx="42" cy="58" r="3.5"/><text x="70" y="72">PHONE</text></g>
+        <g class="node"><rect x="286" y="44" width="88" height="46" rx="12"/><circle class="ok" cx="302" cy="58" r="3.5"/><text x="330" y="72">LAPTOP</text></g>
+        <g class="node"><rect x="26" y="256" width="88" height="46" rx="12"/><circle class="ok" cx="42" cy="270" r="3.5"/><text x="70" y="284">CAMERA</text></g>
+        <g class="node"><rect x="286" y="256" width="88" height="46" rx="12"/><circle class="ok" cx="302" cy="270" r="3.5"/><text x="330" y="284">POS</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="pains">
+  <div class="wrap">
+    <div class="pain"><span aria-hidden="true">📶</span> <span data-t="pain1">النت يقطع في بعض الغرف؟</span></div>
+    <div class="pain"><span aria-hidden="true">🏪</span> <span data-t="pain2">زبائن المحل على نفس شبكة الكاشير؟</span></div>
+    <div class="pain"><span aria-hidden="true">🔑</span> <span data-t="pain3">كلمة سر الراوتر ما تغيّرت من يوم التركيب؟</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap reveal">
+    <span class="kicker" data-t="s_k">الخدمات</span>
+    <h2 data-t="s_h">شنو أقدر أسوي لك؟</h2>
+    <p class="lead" data-t="s_lead">أربع خدمات واضحة، للبيوت والمحلات الصغيرة والمكاتب.</p>
+    <div class="grid">
+      <article class="svc">
+        <span class="num mono">01</span>
+        <div class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 17.5h.01M10 17.5h.01M12 14V8M8.5 5.5a5 5 0 0 1 7 0"/></svg></div>
+        <h3 data-t="s1_h">ضبط الراوتر</h3><p data-t="s1_p">إعداد صحيح من البداية بدل الإعدادات الافتراضية.</p>
+        <ul><li data-t="s1_1">اسم شبكة وكلمة سر قوية</li><li data-t="s1_2">تحديث نظام الراوتر</li><li data-t="s1_3">إقفال الإعدادات الخطرة</li></ul>
+      </article>
+      <article class="svc">
+        <span class="num mono">02</span>
+        <div class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 20h.01"/></svg></div>
+        <h3 data-t="s2_h">تقوية الواي فاي</h3><p data-t="s2_p">تغطية أفضل في كل الغرف والطوابق.</p>
+        <ul><li data-t="s2_1">فحص أماكن ضعف الإشارة</li><li data-t="s2_2">اختيار المكان والقناة المناسبة</li><li data-t="s2_3">اقتراح أجهزة تقوية إذا تحتاج</li></ul>
+      </article>
+      <article class="svc">
+        <span class="num mono">03</span>
+        <div class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1-5h16l1 5M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg></div>
+        <h3 data-t="s3_h">شبكة ضيوف للمحلات</h3><p data-t="s3_p">واي فاي للزبائن مفصول عن أجهزة الشغل.</p>
+        <ul><li data-t="s3_1">شبكة خاصة للكاشير والكاميرات</li><li data-t="s3_2">شبكة منفصلة للزبائن</li><li data-t="s3_3">مناسبة للكافيهات والصالونات والمكاتب</li></ul>
+      </article>
+      <article class="svc">
+        <span class="num mono">04</span>
+        <div class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3 data-t="s4_h">فحص أمان</h3><p data-t="s4_p">أراجع شبكتك وحساباتك وأقفل الثغرات الواضحة.</p>
+        <ul><li data-t="s4_1">فحص إعدادات الشبكة والأجهزة المتصلة</li><li data-t="s4_2">تحقق بخطوتين للواتساب والانستقرام والإيميل</li><li data-t="s4_3">تقرير بسيط باللي تم</li></ul>
+      </article>
+    </div>
+    <div class="price-note">
+      <span style="font-size:24px" aria-hidden="true">💬</span>
+      <p><b data-t="price_b">السعر حسب المعاينة.</b> <span data-t="price_p">ارسل لي المشكلة على الواتساب، وأعطيك السعر قبل ما أبدأ أي شغل.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap reveal">
+    <span class="kicker" data-t="st_k">طريقة الشغل</span>
+    <h2 data-t="st_h">ثلاث خطوات بس</h2>
+    <div class="step-list">
+      <div class="step"><div><h3 data-t="st1_h">راسلني على الواتساب</h3><p data-t="st1_p">اكتب لي المشكلة، ولو تقدر ارسل صورة الراوتر.</p></div></div>
+      <div class="step"><div><h3 data-t="st2_h">معاينة وسعر</h3><p data-t="st2_p">أشوف الوضع وأعطيك الحل والسعر بوضوح.</p></div></div>
+      <div class="step"><div><h3 data-t="st3_h">تنفيذ وشرح</h3><p data-t="st3_p">أخلص الشغل وأشرح لك شنو تغيّر وكيف تحافظ عليه.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap reveal">
+    <span class="kicker" data-t="w_k">شغلي</span>
+    <h2 data-t="w_h">مشاريع اشتغلت عليها</h2>
+    <p class="lead" data-t="w_lead">هذي مشاريع من دراستي الجامعية. مشاريع العملاء تنضاف هنا أول بأول.</p>
+    <div class="work">
+      <article class="proj">
+        <span class="tag" data-t="w1_t">مشروع جامعي • جماعي</span><h3 data-t="w1_h">نظام كشف ومنع التسلل</h3><p data-t="w1_p">نظام يراقب الشبكة وينبّه عند أي نشاط مشبوه، مع قواعد كشف كتبناها بأنفسنا ولوحة لعرض التنبيهات.</p>
+        <div class="tools mono"><span>Snort</span><span>Elasticsearch</span><span>Kibana</span></div>
+      </article>
+      <article class="proj">
+        <span class="tag" data-t="w2_t">مشروع جامعي</span><h3 data-t="w2_h">تصميم شبكة لاسلكية آمنة لمستشفى</h3><p data-t="w2_p">تصميم لحالة دراسية: شبكات مفصولة لكل قسم، ودخول الموظفين بشهادات رقمية بدل كلمة سر مشتركة.</p>
+        <div class="tools mono"><span>VLAN</span><span>802.1X</span><span>EAP-TLS</span></div>
+      </article>
+      <article class="proj">
+        <span class="tag" data-t="w3_t">معامل جامعية</span><h3 data-t="w3_h">إعداد وتأمين الراوترات والسويتشات</h3><p data-t="w3_p">ضبط أجهزة Cisco و Huawei: صلاحيات المستخدمين، الدخول الآمن، وتسجيل الأحداث ومراقبة الأجهزة.</p>
+        <div class="tools mono"><span>Cisco IOS</span><span>Huawei VRP</span><span>AAA</span><span>SSH</span></div>
+      </article>
+      <article class="proj">
+        <span class="tag" data-t="w4_t">معامل جامعية</span><h3 data-t="w4_h">تحليل حركة الشبكة</h3><p data-t="w4_p">قراءة حزم البيانات واكتشاف النشاط غير الطبيعي، ثم كتابة قواعد تكشفه تلقائياً.</p>
+        <div class="tools mono"><span>Wireshark</span><span>Kali Linux</span><span>tcpdump</span></div>
+      </article>
+      <article class="proj next">
+        <h3 data-t="wn_h">شبكتك ممكن تكون المشروع الجاي هنا</h3><p data-t="wn_p">بيت، محل، أو مكتب.</p>
+        <a href="https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B4%D8%A8%D9%83%D8%A7%D8%AA" target="_blank" rel="noopener" class="js-cta" data-event="Lead" data-a="href:WA_BOOK" data-t="wn_a">احجز الحين ←</a>
+      </article>
+    </div>
+    <!-- Client reviews: add a real client review here after your first job -->
+  </div>
+</section>
+
+<section class="creds" id="creds">
+  <div class="wrap reveal">
+    <span class="kicker" data-t="c_k">الدراسة والشهادات</span>
+    <h2 data-t="c_h">على شنو مبني شغلي؟</h2>
+    <div class="cred-grid">
+      <div class="cred">
+        <h3>🎓 <span data-t="c1_h">جامعة التكنولوجيا – البحرين (UTB)</span></h3><p data-t="c1_p">تقنية المعلومات، تخصص الشبكات والأمن السيبراني.</p>
+        <div class="pills"><span data-t="c1_1">الشبكات اللاسلكية</span><span data-t="c1_2">أمن الشبكات</span><span data-t="c1_3">أنظمة كشف التسلل</span><span data-t="c1_4">التشفير</span><span data-t="c1_5">حوكمة أمن المعلومات</span></div>
+      </div>
+      <div class="cred">
+        <h3>📜 Huawei ICT Academy</h3><p data-t="c2_p">أكملت 7 دورات HCIA في 2026.</p>
+        <div class="pills mono"><span>Datacom</span><span>Cloud Computing</span><span>AI</span><span>Big Data</span><span>IoT</span><span>openEuler</span><span>openGauss</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hire" id="hire">
+  <div class="wrap reveal">
+    <div>
+      <span class="kicker" data-t="h_k">للشركات وأصحاب العمل</span>
+      <h2 data-t="h_h">أبحث عن فرصة في الشبكات أو الأمن السيبراني</h2>
+      <p class="lead" data-t="h_lead">تدريب أو وظيفة. أجمع بين الدراسة المتخصصة والتعامل المباشر مع العملاء.</p>
+      <div class="skills mono">
+        <span>Cisco IOS</span><span>Huawei VRP</span><span>Snort</span><span>Wireshark</span><span>Kali Linux</span><span>Packet Tracer</span><span>ELK</span>
+      </div>
+      <div class="actions">
+        <a href="https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9" target="_blank" rel="noopener" class="btn btn-wa js-cta" data-event="Contact" data-a="href:WA_JOB" data-t="h_btn1">تواصل معي</a>
+        <a href="mailto:raedsohail3@gmail.com" class="btn btn-line js-cta" data-event="Contact" data-t="h_btn2">راسلني بالإيميل</a>
+        <!-- When the links are ready, remove the comment marks around these two buttons:
+        <a href="Raid-Sohail-CV.pdf" class="btn btn-line" download data-t="h_cv">حمّل السيرة الذاتية</a>
+        <a href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener" class="btn btn-line">LinkedIn</a>
+        -->
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b data-t="f1_b">الدراسة</b><span data-t="f1_s">تقنية المعلومات، شبكات وأمن سيبراني – UTB</span></div>
+      <div class="fact"><b data-t="f2_b">الشهادات</b><span data-t="f2_s">7 دورات Huawei HCIA</span></div>
+      <div class="fact"><b data-t="f3_b">خبرة مع العملاء</b><span data-t="f3_s">مبيعات وخدمة عملاء ومركز اتصال منذ 2019</span></div>
+      <div class="fact"><b data-t="f4_b">اللغات</b><span data-t="f4_s">العربية، الإنجليزية، الأردية</span></div>
+      <div class="fact"><b data-t="f5_b">الإيميل</b><span class="mono">raedsohail3@gmail.com</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <span class="kicker" data-t="q_k">أسئلة شائعة</span>
+    <h2 data-t="q_h">قبل لا تراسلني</h2>
+    <div class="faq-list">
+      <details><summary data-t="q1">كم السعر؟</summary><p data-t="a1">يعتمد على حجم المكان ونوع المشكلة. ارسل لي التفاصيل على الواتساب وأعطيك السعر قبل البدء.</p></details>
+      <details><summary data-t="q2">أي مناطق تغطي؟</summary><p data-t="a2">أشتغل داخل البحرين. ارسل لي منطقتك وأأكد لك.</p></details>
+      <details><summary data-t="q3">هل لازم أشتري أجهزة جديدة؟</summary><p data-t="a3">مو دايماً. أغلب المشاكل تنحل بضبط الأجهزة الموجودة. وإذا تحتاج جهاز، أقترح عليك المناسب وأنت تقرر.</p></details>
+      <details><summary data-t="q4">هل أنت شركة؟</summary><p data-t="a4">لا، أشتغل بشكل فردي. أنا طالب متخصص في الشبكات والأمن السيبراني.</p></details>
+      <details><summary data-t="q5">شنو يصير لو رجعت المشكلة؟</summary><p data-t="a5">راسلني على نفس الرقم ونشوف السبب سوا.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <div class="final-box">
+      <h2 data-t="fin_h">خلّنا نصلّح شبكتك</h2>
+      <p data-t="fin_p">رسالة وحدة على الواتساب تكفي عشان نبدأ.</p>
+      <a href="https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B4%D8%A8%D9%83%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-dark js-cta" data-event="Lead" data-a="href:WA_BOOK" data-t="cta_wa">احجز خدمة على الواتساب</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="mailto:raedsohail3@gmail.com" class="mono">raedsohail3@gmail.com</a></p>
+    <p>© 2026 <span class="mono">Pingo</span> • <span data-t="foot">رائد سهيل • شبكات وحماية • البحرين</span></p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a href="https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B4%D8%A8%D9%83%D8%A7%D8%AA" target="_blank" rel="noopener" class="btn btn-wa js-cta" data-event="Lead" data-a="href:WA_BOOK">💬 <span data-t="cta_wa">احجز خدمة على الواتساب</span></a>
+</div>
+
+<script>
+{
+const D={"ar": {"WA_BOOK": "https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B4%D8%A8%D9%83%D8%A7%D8%AA", "WA_JOB": "https://wa.me/97333066088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D8%B5%D8%A9%20%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9", "a1": "يعتمد على حجم المكان ونوع المشكلة. ارسل لي التفاصيل على الواتساب وأعطيك السعر قبل البدء.", "a2": "أشتغل داخل البحرين. ارسل لي منطقتك وأأكد لك.", "a3": "مو دايماً. أغلب المشاكل تنحل بضبط الأجهزة الموجودة. وإذا تحتاج جهاز، أقترح عليك المناسب وأنت تقرر.", "a4": "لا، أشتغل بشكل فردي. أنا طالب متخصص في الشبكات والأمن السيبراني.", "a5": "راسلني على نفس الرقم ونشوف السبب سوا.", "c1_1": "الشبكات اللاسلكية", "c1_2": "أمن الشبكات", "c1_3": "أنظمة كشف التسلل", "c1_4": "التشفير", "c1_5": "حوكمة أمن المعلومات", "c1_h": "جامعة التكنولوجيا – البحرين (UTB)", "c1_p": "تقنية المعلومات، تخصص الشبكات والأمن السيبراني.", "c2_p": "أكملت 7 دورات HCIA في 2026.", "c_h": "على شنو مبني شغلي؟", "c_k": "الدراسة والشهادات", "chip1": "تعرف السعر قبل البدء", "chip2": "أشرح لك كل شي سويته", "chip3": "عربي • English • اردو", "cta_hire": "للشركات: تعرّف عليّ", "cta_wa": "احجز خدمة على الواتساب", "desc": "Pingo مع رائد سهيل: ضبط الراوتر، تقوية الواي فاي، شبكة ضيوف للمحلات وفحص أمان الشبكة والحسابات في البحرين. احجز على الواتساب.", "dir": "rtl", "f1_b": "الدراسة", "f1_s": "تقنية المعلومات، شبكات وأمن سيبراني – UTB", "f2_b": "الشهادات", "f2_s": "7 دورات Huawei HCIA", "f3_b": "خبرة مع العملاء", "f3_s": "مبيعات وخدمة عملاء ومركز اتصال منذ 2019", "f4_b": "اللغات", "f4_s": "العربية، الإنجليزية، الأردية", "f5_b": "الإيميل", "fin_h": "خلّنا نصلّح شبكتك", "fin_p": "رسالة وحدة على الواتساب تكفي عشان نبدأ.", "foot": "رائد سهيل • شبكات وحماية • البحرين", "h1": "شبكة <em>أسرع<\/em> وأكثر <em>أماناً<\/em> لبيتك أو محلك", "h_btn1": "تواصل معي", "h_btn2": "راسلني بالإيميل", "h_cv": "حمّل السيرة الذاتية", "h_h": "أبحث عن فرصة في الشبكات أو الأمن السيبراني", "h_k": "للشركات وأصحاب العمل", "h_lead": "تدريب أو وظيفة. أجمع بين الدراسة المتخصصة والتعامل المباشر مع العملاء.", "nav1": "الخدمات", "nav2": "شغلي", "nav3": "الشهادات", "nav4": "للشركات", "nav_cta": "احجز خدمة", "navlabel": "أقسام الصفحة", "pain1": "النت يقطع في بعض الغرف؟", "pain2": "زبائن المحل على نفس شبكة الكاشير؟", "pain3": "كلمة سر الراوتر ما تغيّرت من يوم التركيب؟", "price_b": "السعر حسب المعاينة.", "price_p": "ارسل لي المشكلة على الواتساب، وأعطيك السعر قبل ما أبدأ أي شغل.", "q1": "كم السعر؟", "q2": "أي مناطق تغطي؟", "q3": "هل لازم أشتري أجهزة جديدة؟", "q4": "هل أنت شركة؟", "q5": "شنو يصير لو رجعت المشكلة؟", "q_h": "قبل لا تراسلني", "q_k": "أسئلة شائعة", "s1_1": "اسم شبكة وكلمة سر قوية", "s1_2": "تحديث نظام الراوتر", "s1_3": "إقفال الإعدادات الخطرة", "s1_h": "ضبط الراوتر", "s1_p": "إعداد صحيح من البداية بدل الإعدادات الافتراضية.", "s2_1": "فحص أماكن ضعف الإشارة", "s2_2": "اختيار المكان والقناة المناسبة", "s2_3": "اقتراح أجهزة تقوية إذا تحتاج", "s2_h": "تقوية الواي فاي", "s2_p": "تغطية أفضل في كل الغرف والطوابق.", "s3_1": "شبكة خاصة للكاشير والكاميرات", "s3_2": "شبكة منفصلة للزبائن", "s3_3": "مناسبة للكافيهات والصالونات والمكاتب", "s3_h": "شبكة ضيوف للمحلات", "s3_p": "واي فاي للزبائن مفصول عن أجهزة الشغل.", "s4_1": "فحص إعدادات الشبكة والأجهزة المتصلة", "s4_2": "تحقق بخطوتين للواتساب والانستقرام والإيميل", "s4_3": "تقرير بسيط باللي تم", "s4_h": "فحص أمان", "s4_p": "أراجع شبكتك وحساباتك وأقفل الثغرات الواضحة.", "s_h": "شنو أقدر أسوي لك؟", "s_k": "الخدمات", "s_lead": "أربع خدمات واضحة، للبيوت والمحلات الصغيرة والمكاتب.", "st1_h": "راسلني على الواتساب", "st1_p": "اكتب لي المشكلة، ولو تقدر ارسل صورة الراوتر.", "st2_h": "معاينة وسعر", "st2_p": "أشوف الوضع وأعطيك الحل والسعر بوضوح.", "st3_h": "تنفيذ وشرح", "st3_p": "أخلص الشغل وأشرح لك شنو تغيّر وكيف تحافظ عليه.", "st_h": "ثلاث خطوات بس", "st_k": "طريقة الشغل", "sub": "أنا رائد سهيل، طالب شبكات وأمن سيبراني في البحرين. أضبط الراوتر، أقوّي الواي فاي، وأحمي شبكتك وحساباتك.", "tagline": "شبكات وحماية", "title": "Pingo | شبكات وحماية في البحرين", "topo": "رسم توضيحي: راوتر في الوسط متصل بجوال ولابتوب وكاميرا وجهاز كاشير", "w1_h": "نظام كشف ومنع التسلل", "w1_p": "نظام يراقب الشبكة وينبّه عند أي نشاط مشبوه، مع قواعد كشف كتبناها بأنفسنا ولوحة لعرض التنبيهات.", "w1_t": "مشروع جامعي • جماعي", "w2_h": "تصميم شبكة لاسلكية آمنة لمستشفى", "w2_p": "تصميم لحالة دراسية: شبكات مفصولة لكل قسم، ودخول الموظفين بشهادات رقمية بدل كلمة سر مشتركة.", "w2_t": "مشروع جامعي", "w3_h": "إعداد وتأمين الراوترات والسويتشات", "w3_p": "ضبط أجهزة Cisco و Huawei: صلاحيات المستخدمين، الدخول الآمن، وتسجيل الأحداث ومراقبة الأجهزة.", "w3_t": "معامل جامعية", "w4_h": "تحليل حركة الشبكة", "w4_p": "قراءة حزم البيانات واكتشاف النشاط غير الطبيعي، ثم كتابة قواعد تكشفه تلقائياً.", "w4_t": "معامل جامعية", "w_h": "مشاريع اشتغلت عليها", "w_k": "شغلي", "w_lead": "هذي مشاريع من دراستي الجامعية. مشاريع العملاء تنضاف هنا أول بأول.", "wn_a": "احجز الحين ←", "wn_h": "شبكتك ممكن تكون المشروع الجاي هنا", "wn_p": "بيت، محل، أو مكتب."}, "en": {"WA_BOOK": "https://wa.me/97333066088?text=Hi%20Raid%2C%20I%27d%20like%20to%20book%20a%20network%20service", "WA_JOB": "https://wa.me/97333066088?text=Hi%20Raid%2C%20I%27m%20contacting%20you%20about%20a%20job%20opportunity", "a1": "It depends on the size of the place and the problem. Send me the details on WhatsApp and I'll give you the price before I start.", "a2": "I work across Bahrain. Send me your area and I'll confirm.", "a3": "Not always. Most problems are fixed by setting up the devices you already have. If you do need a new one, I'll suggest the right device and you decide.", "a4": "No, I work independently. I'm a student specialising in networking and cybersecurity.", "a5": "Message me on the same number and we'll find the cause together.", "c1_1": "Wireless networks", "c1_2": "Network security", "c1_3": "Intrusion detection", "c1_4": "Cryptography", "c1_5": "Information security governance", "c1_h": "University of Technology Bahrain (UTB)", "c1_p": "Information Technology, majoring in Networking and Cybersecurity.", "c2_p": "Completed 7 HCIA courses in 2026.", "c_h": "What my work is built on", "c_k": "Education & certificates", "chip1": "Price agreed before I start", "chip2": "I explain everything I did", "chip3": "Arabic • English • Urdu", "cta_hire": "For companies: meet me", "cta_wa": "Book on WhatsApp", "desc": "Pingo with Raid Sohail: router setup, Wi-Fi boosting, guest Wi-Fi for shops, and network and account security checks in Bahrain. Book on WhatsApp.", "dir": "ltr", "f1_b": "Studies", "f1_s": "IT, Networking & Cybersecurity – UTB", "f2_b": "Certificates", "f2_s": "7 Huawei HCIA courses", "f3_b": "Customer experience", "f3_s": "Sales, customer service and call centre since 2019", "f4_b": "Languages", "f4_s": "Arabic, English, Urdu", "f5_b": "Email", "fin_h": "Let's fix your network", "fin_p": "One WhatsApp message is all it takes to start.", "foot": "Raid Sohail • Networks & Security • Bahrain", "h1": "A <em>faster<\/em>, <em>safer<\/em> network for your home or shop", "h_btn1": "Contact me", "h_btn2": "Email me", "h_cv": "Download my CV", "h_h": "Looking for an opportunity in networking or cybersecurity", "h_k": "For companies & employers", "h_lead": "Internship or job. I combine specialist studies with hands-on customer experience.", "nav1": "Services", "nav2": "My work", "nav3": "Certificates", "nav4": "For companies", "nav_cta": "Book a service", "navlabel": "Page sections", "pain1": "Wi-Fi dropping in some rooms?", "pain2": "Shop customers on the same network as your cashier?", "pain3": "Router password never changed since it was installed?", "price_b": "Price depends on the visit.", "price_p": "Send me the problem on WhatsApp and I'll give you the price before I start any work.", "q1": "How much does it cost?", "q2": "Which areas do you cover?", "q3": "Do I need to buy new devices?", "q4": "Are you a company?", "q5": "What if the problem comes back?", "q_h": "Before you message me", "q_k": "FAQ", "s1_1": "Strong network name and password", "s1_2": "Router software update", "s1_3": "Risky settings switched off", "s1_h": "Router setup", "s1_p": "Set up properly from day one, not left on default settings.", "s2_1": "Find weak-signal spots", "s2_2": "Pick the right position and channel", "s2_3": "Suggest extenders if you need them", "s2_h": "Wi-Fi boost", "s2_p": "Better coverage in every room and on every floor.", "s3_1": "Private network for cashier and cameras", "s3_2": "Separate network for customers", "s3_3": "Great for cafés, salons and offices", "s3_h": "Guest Wi-Fi for shops", "s3_p": "Customer Wi-Fi kept separate from your work devices.", "s4_1": "Check network settings and connected devices", "s4_2": "Two-step verification for WhatsApp, Instagram and email", "s4_3": "A simple report of what was done", "s4_h": "Security check", "s4_p": "I review your network and accounts and close the obvious gaps.", "s_h": "What can I do for you?", "s_k": "Services", "s_lead": "Four clear services for homes, small shops and offices.", "st1_h": "Message me on WhatsApp", "st1_p": "Tell me the problem, and send a photo of your router if you can.", "st2_h": "Visit and price", "st2_p": "I check the setup and give you a clear fix and price.", "st3_h": "Fix and explain", "st3_p": "I finish the job and show you what changed and how to keep it that way.", "st_h": "Just three steps", "st_k": "How it works", "sub": "I'm Raid Sohail, a networking and cybersecurity student in Bahrain. I set up routers, boost Wi-Fi, and protect your network and accounts.", "tagline": "Networks & Security", "title": "Pingo | Networks & Security in Bahrain", "topo": "Illustration: a router in the middle connected to a phone, laptop, camera and POS device", "w1_h": "Intrusion detection & prevention system", "w1_p": "A system that watches the network and alerts on suspicious activity, with detection rules we wrote ourselves and a dashboard for the alerts.", "w1_t": "University project • Team", "w2_h": "Secure wireless network for a hospital", "w2_p": "A case-study design: a separate network for each department, and staff log in with digital certificates instead of a shared password.", "w2_t": "University project", "w3_h": "Setting up and securing routers & switches", "w3_p": "Configuring Cisco and Huawei devices: user permissions, secure remote access, event logging and device monitoring.", "w3_t": "University labs", "w4_h": "Network traffic analysis", "w4_p": "Reading data packets, spotting unusual activity, then writing rules that detect it automatically.", "w4_t": "University labs", "w_h": "Projects I've worked on", "w_k": "My work", "w_lead": "These are projects from my university studies. Client projects will be added here as they come.", "wn_a": "Book now →", "wn_h": "Your network could be the next project here", "wn_p": "Home, shop or office."}, "ur": {"WA_BOOK": "https://wa.me/97333066088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%DB%8C%DA%A9%D9%85%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D9%85%DB%8C%DA%BA%20%D9%86%DB%8C%D9%B9%20%D9%88%D8%B1%DA%A9%20%D8%B3%D8%B1%D9%88%D8%B3%20%D8%A8%DA%A9%20%DA%A9%D8%B1%D9%86%D8%A7%20%DA%86%D8%A7%DB%81%D8%AA%D8%A7%20%DB%81%D9%88%DA%BA", "WA_JOB": "https://wa.me/97333066088?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%DB%8C%DA%A9%D9%85%20%D8%B1%D8%A7%D8%A6%D8%AF%D8%8C%20%D9%85%DB%8C%DA%BA%20%D9%86%D9%88%DA%A9%D8%B1%DB%8C%20%DA%A9%DB%92%20%D9%85%D9%88%D9%82%D8%B9%20%DA%A9%DB%92%20%D8%A8%D8%A7%D8%B1%DB%92%20%D9%85%DB%8C%DA%BA%20%D8%B1%D8%A7%D8%A8%D8%B7%DB%81%20%DA%A9%D8%B1%20%D8%B1%DB%81%D8%A7%20%DB%81%D9%88%DA%BA", "a1": "یہ جگہ کے سائز اور مسئلے پر منحصر ہے۔ واٹس ایپ پر تفصیل بھیجیں، میں کام شروع کرنے سے پہلے قیمت بتا دوں گا۔", "a2": "میں بحرین کے اندر کام کرتا ہوں۔ اپنا علاقہ بھیجیں، میں تصدیق کر دوں گا۔", "a3": "ہمیشہ نہیں۔ زیادہ تر مسائل موجودہ آلات کی صحیح سیٹنگ سے حل ہو جاتے ہیں۔ اگر نیا آلہ چاہیے ہو تو میں مناسب آلہ تجویز کروں گا، فیصلہ آپ کا ہوگا۔", "a4": "نہیں، میں انفرادی طور پر کام کرتا ہوں۔ میں نیٹ ورکنگ اور سائبر سیکیورٹی کا طالب علم ہوں۔", "a5": "اسی نمبر پر میسج کریں، ہم مل کر وجہ تلاش کریں گے۔", "c1_1": "وائرلیس نیٹ ورکس", "c1_2": "نیٹ ورک سیکیورٹی", "c1_3": "انٹروژن ڈیٹیکشن", "c1_4": "کرپٹوگرافی", "c1_5": "انفارمیشن سیکیورٹی گورننس", "c1_h": "یونیورسٹی آف ٹیکنالوجی بحرین (UTB)", "c1_p": "انفارمیشن ٹیکنالوجی، نیٹ ورکنگ اور سائبر سیکیورٹی میں اسپیشلائزیشن۔", "c2_p": "2026 میں HCIA کے 7 کورسز مکمل کیے۔", "c_h": "میرا کام کس بنیاد پر ہے؟", "c_k": "تعلیم اور سرٹیفیکیٹس", "chip1": "کام سے پہلے قیمت طے", "chip2": "جو کام کروں، آپ کو سمجھاتا ہوں", "chip3": "عربی • انگریزی • اردو", "cta_hire": "کمپنیوں کے لیے: میرا تعارف", "cta_wa": "واٹس ایپ پر بک کریں", "desc": "Pingo، رائد سہیل کے ساتھ: راؤٹر سیٹ اپ، وائی فائی بہتر بنانا، دکانوں کے لیے گیسٹ وائی فائی، اور بحرین میں نیٹ ورک اور اکاؤنٹس کا سیکیورٹی چیک۔ واٹس ایپ پر بک کریں۔", "dir": "rtl", "f1_b": "تعلیم", "f1_s": "آئی ٹی، نیٹ ورکنگ اور سائبر سیکیورٹی – UTB", "f2_b": "سرٹیفیکیٹس", "f2_s": "Huawei HCIA کے 7 کورسز", "f3_b": "گاہکوں کا تجربہ", "f3_s": "2019 سے سیلز، کسٹمر سروس اور کال سینٹر", "f4_b": "زبانیں", "f4_s": "عربی، انگریزی، اردو", "f5_b": "ای میل", "fin_h": "آئیں آپ کا نیٹ ورک ٹھیک کریں", "fin_p": "شروع کرنے کے لیے واٹس ایپ پر ایک میسج کافی ہے۔", "foot": "رائد سہیل • نیٹ ورک اور سیکیورٹی • بحرین", "h1": "آپ کے گھر یا دکان کے لیے <em>تیز<\/em> اور <em>محفوظ<\/em> نیٹ ورک", "h_btn1": "مجھ سے رابطہ کریں", "h_btn2": "ای میل کریں", "h_cv": "میری سی وی ڈاؤن لوڈ کریں", "h_h": "نیٹ ورکنگ یا سائبر سیکیورٹی میں موقع کی تلاش", "h_k": "کمپنیوں اور آجروں کے لیے", "h_lead": "انٹرنشپ یا نوکری۔ میرے پاس خصوصی تعلیم کے ساتھ گاہکوں سے براہِ راست کام کا تجربہ بھی ہے۔", "nav1": "سروسز", "nav2": "میرا کام", "nav3": "سرٹیفیکیٹس", "nav4": "کمپنیوں کے لیے", "nav_cta": "سروس بک کریں", "navlabel": "صفحے کے حصے", "pain1": "کچھ کمروں میں انٹرنیٹ بار بار کٹ جاتا ہے؟", "pain2": "دکان کے گاہک اور کیشیئر ایک ہی نیٹ ورک پر ہیں؟", "pain3": "راؤٹر کا پاس ورڈ لگنے کے دن سے کبھی نہیں بدلا؟", "price_b": "قیمت معائنے کے بعد۔", "price_p": "واٹس ایپ پر مسئلہ بھیجیں، میں کام شروع کرنے سے پہلے آپ کو قیمت بتا دوں گا۔", "q1": "قیمت کتنی ہے؟", "q2": "آپ کن علاقوں میں کام کرتے ہیں؟", "q3": "کیا مجھے نئے آلات خریدنے ہوں گے؟", "q4": "کیا آپ کوئی کمپنی ہیں؟", "q5": "اگر مسئلہ دوبارہ آ جائے تو؟", "q_h": "میسج کرنے سے پہلے", "q_k": "عام سوالات", "s1_1": "مضبوط نیٹ ورک نام اور پاس ورڈ", "s1_2": "راؤٹر سافٹ ویئر اپ ڈیٹ", "s1_3": "خطرناک سیٹنگز بند", "s1_h": "راؤٹر سیٹ اپ", "s1_p": "شروع سے درست سیٹنگ، ڈیفالٹ سیٹنگز پر نہیں چھوڑا جاتا۔", "s2_1": "کمزور سگنل والی جگہوں کی جانچ", "s2_2": "صحیح جگہ اور چینل کا انتخاب", "s2_3": "ضرورت ہو تو ایکسٹینڈر کا مشورہ", "s2_h": "وائی فائی بہتر بنانا", "s2_p": "ہر کمرے اور ہر منزل میں بہتر کوریج۔", "s3_1": "کیشیئر اور کیمروں کے لیے الگ نیٹ ورک", "s3_2": "گاہکوں کے لیے علیحدہ نیٹ ورک", "s3_3": "کیفے، سیلون اور دفاتر کے لیے بہترین", "s3_h": "دکانوں کے لیے گیسٹ وائی فائی", "s3_p": "گاہکوں کا وائی فائی آپ کے کام کے آلات سے الگ۔", "s4_1": "نیٹ ورک سیٹنگز اور جڑے ہوئے آلات کی جانچ", "s4_2": "واٹس ایپ، انسٹاگرام اور ای میل کے لیے ٹو اسٹیپ ویریفکیشن", "s4_3": "کیے گئے کام کی سادہ رپورٹ", "s4_h": "سیکیورٹی چیک", "s4_p": "میں آپ کے نیٹ ورک اور اکاؤنٹس کا جائزہ لے کر واضح خامیاں دور کرتا ہوں۔", "s_h": "میں آپ کے لیے کیا کر سکتا ہوں؟", "s_k": "سروسز", "s_lead": "گھروں، چھوٹی دکانوں اور دفاتر کے لیے چار واضح سروسز۔", "st1_h": "واٹس ایپ پر میسج کریں", "st1_p": "مسئلہ لکھیں، اور ہو سکے تو راؤٹر کی تصویر بھیجیں۔", "st2_h": "معائنہ اور قیمت", "st2_p": "میں صورتحال دیکھ کر واضح حل اور قیمت بتاتا ہوں۔", "st3_h": "کام اور وضاحت", "st3_p": "کام مکمل کر کے بتاتا ہوں کہ کیا بدلا اور اسے کیسے برقرار رکھیں۔", "st_h": "صرف تین قدم", "st_k": "کام کا طریقہ", "sub": "میں رائد سہیل ہوں، بحرین میں نیٹ ورکنگ اور سائبر سیکیورٹی کا طالب علم۔ میں راؤٹر سیٹ کرتا ہوں، وائی فائی بہتر بناتا ہوں، اور آپ کے نیٹ ورک اور اکاؤنٹس کو محفوظ رکھتا ہوں۔", "tagline": "نیٹ ورک اور سیکیورٹی", "title": "Pingo | بحرین میں نیٹ ورک اور سیکیورٹی", "topo": "تصویر: درمیان میں راؤٹر جو فون، لیپ ٹاپ، کیمرے اور کیشیئر مشین سے جڑا ہے", "w1_h": "انٹروژن ڈیٹیکشن اور پریوینشن سسٹم", "w1_p": "ایک سسٹم جو نیٹ ورک پر نظر رکھتا ہے اور کسی بھی مشکوک سرگرمی پر الرٹ دیتا ہے، ہمارے اپنے لکھے ہوئے ڈیٹیکشن رولز اور الرٹس کے ڈیش بورڈ کے ساتھ۔", "w1_t": "یونیورسٹی پروجیکٹ • ٹیم", "w2_h": "ہسپتال کے لیے محفوظ وائرلیس نیٹ ورک", "w2_p": "ایک کیس اسٹڈی کا ڈیزائن: ہر شعبے کے لیے الگ نیٹ ورک، اور عملہ مشترکہ پاس ورڈ کے بجائے ڈیجیٹل سرٹیفیکیٹس سے لاگ اِن کرتا ہے۔", "w2_t": "یونیورسٹی پروجیکٹ", "w3_h": "راؤٹرز اور سوئچز کی سیٹنگ اور حفاظت", "w3_p": "Cisco اور Huawei آلات کی کنفیگریشن: یوزر پرمیشنز، محفوظ ریموٹ رسائی، ایونٹ لاگنگ اور آلات کی نگرانی۔", "w3_t": "یونیورسٹی لیبز", "w4_h": "نیٹ ورک ٹریفک کا تجزیہ", "w4_p": "ڈیٹا پیکٹس پڑھنا، غیر معمولی سرگرمی پہچاننا، پھر ایسے رولز لکھنا جو اسے خودبخود پکڑ لیں۔", "w4_t": "یونیورسٹی لیبز", "w_h": "وہ پروجیکٹس جن پر میں نے کام کیا", "w_k": "میرا کام", "w_lead": "یہ میری یونیورسٹی کی پڑھائی کے پروجیکٹس ہیں۔ کلائنٹس کے پروجیکٹس آتے ہی یہاں شامل ہوں گے۔", "wn_a": "ابھی بک کریں ←", "wn_h": "آپ کا نیٹ ورک یہاں اگلا پروجیکٹ ہو سکتا ہے", "wn_p": "گھر، دکان یا دفتر۔"}};
+const root=document.documentElement, desc=document.getElementById('m-desc');
+const btns=[...document.querySelectorAll('.langs button')];
+function setLang(l){
+  const d=D[l]; if(!d) return;
+  root.lang=l; root.dir=d.dir; document.title=d.title; if(desc) desc.content=d.desc;
+  document.querySelectorAll('[data-t]').forEach(e=>{ e.innerHTML=d[e.dataset.t]; });
+  document.querySelectorAll('[data-a]').forEach(e=>{ e.dataset.a.split(',').forEach(p=>{ const [a,k]=p.split(':'); e.setAttribute(a,d[k]); }); });
+  btns.forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.l===l)));
+  try{ localStorage.setItem('pingo-lang',l); }catch(e){}
+}
+btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+window.addEventListener('hashchange',()=>{ const h=location.hash.slice(1); if(D[h]) setLang(h); });
+let start='ar';
+try{ const s=localStorage.getItem('pingo-lang'); if(D[s]) start=s; }catch(e){}
+const h=location.hash.slice(1); if(D[h]) start=h;
+setLang(start);
+}
+</script>
+<script>
+document.querySelectorAll('.js-cta').forEach(function(el){
+  el.addEventListener('click',function(){
+    if(typeof fbq==='function'){ fbq('track', el.dataset.event || 'Lead'); }
+  });
+});
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);} });
+  },{threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
